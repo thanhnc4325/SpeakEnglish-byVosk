@@ -1,0 +1,85 @@
+/* Nền toàn màn hình: Gradient xanh pastel nhạt */
+.root-bg {
+    -fx-background-color: linear-gradient(to bottom right, #E0F2FE, #BAE6FD);
+    -fx-font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Khung Card chính: Bo góc 20px, viền trắng, đổ bóng mềm */
+.auth-card {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 30, 0, 0, 15);
+}
+
+/* Nửa bên trái (Chứa Logo) */
+.left-pane {
+    -fx-background-color: #8CD5F9; /* Màu xanh chuẩn web cũ */
+    -fx-background-radius: 8 0 0 8;
+}
+
+/* Nửa bên phải (Chứa Form) */
+.right-pane {
+    -fx-background-color: white;
+    -fx-background-radius: 0 8 8 0;
+}
+
+/* Chữ SpeakUp Logo */
+.logo-text {
+    -fx-text-fill: white;
+    -fx-font-size: 46px;
+    -fx-font-weight: 900;
+    -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.1), 5, 0, 0, 2);
+}
+
+.slogan-text {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+/* Tiêu đề Form (Xin chào / Tạo tài khoản) */
+.form-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #3B82F6;
+}
+
+/* Nhãn Text (Tài khoản, Mật khẩu...) */
+.form-label {
+    -fx-text-fill: #6B7280;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* Ô nhập liệu (Trơn, xám nhạt, bo góc mềm) */
+.input-field {
+    -fx-background-color: #F1F5F9;
+    -fx-background-radius: 8;
+    -fx-border-color: transparent;
+    -fx-padding: 12 15;
+    -fx-font-size: 14px;
+    -fx-text-fill: #1E293B;
+}
+
+/* Khi click chuột vào ô nhập liệu (Sáng lên viền xanh) */
+.input-field:focused {
+    -fx-background-color: white;
+    -fx-border-color: #93C5FD;
+    -fx-border-radius: 8;
+    -fx-border-width: 2px;
+}
+
+/* Nút bấm Đăng nhập/Đăng ký */
+.primary-btn {
+    -fx-background-color: #8CD5F9;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-padding: 12;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+/* Hiệu ứng khi lướt chuột qua nút */
+.primary-btn:hover {
+    -fx-background-color: #3B82F6;
+}
